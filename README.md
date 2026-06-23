@@ -1,4 +1,4 @@
-## Python Script to help me cancel subscriptions (and prove I can code without LLM agents)
+## Python Script to help me cancel subscriptions
 
 ### TODO
 - [ ] setup github actions with proper cron dates
